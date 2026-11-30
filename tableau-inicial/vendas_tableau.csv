@@ -1,0 +1,9 @@
+Pedido,Data,Categoria,Produto,Quantidade,Preco_Unitario,Custo_Unitario
+P001,2026-09-01,Móveis,Mesa,2,650,420
+P002,2026-09-05,Escritório,Caderno,3,30,13
+P003,2026-09-10,Tecnologia,Monitor,4,900,650
+P004,2026-09-15,Móveis,Cadeira,1,390,235
+P005,2026-10-01,Escritório,Caneta,2,10,5
+P006,2026-10-05,Tecnologia,Teclado,1,120,80
+P007,2026-10-10,Móveis,Mesa,3,650,420
+P008,2026-10-15,Tecnologia,Mouse,2,80,45
