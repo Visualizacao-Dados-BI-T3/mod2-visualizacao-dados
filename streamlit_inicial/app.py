@@ -2,7 +2,9 @@
 # pip freeze > requirements.txt
 
 import streamlit as st
+from datetime import datetime
 
+st.write(datetime.now())
 st.title("Minha primeira aplicação streamlit!")
 st.header("Isso é um header")
 st.subheader("Isso é um subheader")
@@ -83,3 +85,5 @@ conteudo_pagina = """
 """
 
 st.html(conteudo_pagina)
+
+meta = st.slider("Meta", 0, 100)
