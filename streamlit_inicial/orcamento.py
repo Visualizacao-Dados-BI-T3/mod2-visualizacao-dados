@@ -14,7 +14,7 @@ gasto = st.number_input("Valor gasto (R$)", min_value=0)
 # despesas_previstas = orcado * (percentual / 100)
 
 saldo = orcado - gasto
-percentual_comprometido = gasto / orcado # 2
+percentual_comprometido = gasto / orcado if orcado > 0 else 0 # 2
 
 # st.write("Orçado: ", orcado)
 # # st.write("% comprometido", percentual/100)
